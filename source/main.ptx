@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1908. -->
+<!-- Catalog record: books/mathematische-annalen-1908-v65.yml.  Scan: internet-archive sim_mathematische-annalen_1908_65. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1908-v65">
+        <title>Mathematische Annalen</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Inhalt des fünfundsechzigsten Bandes, printed pages iii-iv -->
+            <xi:include href="entries/contents.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Die Bewegung eines Elektrons unter dem Einflusse einer stets gleich gerichteten Kraft, printed pages 1-86 -->
+        <xi:include href="entries/hertz-1908.ptx"/>
+        <!-- Original: Über die Integralgleichungen der Elektronentheorie, printed pages 87-106 -->
+        <xi:include href="entries/herglotz-1908.ptx"/>
+        <!-- Original: Neuer Beweis für die Möglichkeit einer Wohlordnung, printed pages 107-128 -->
+        <xi:include href="entries/zermelo-1908.ptx"/>
+        <!-- Original: Die Rationalitätsgruppe einer linearen homogenen Differentialgleichung, printed pages 129-160 -->
+        <xi:include href="entries/loewy-1908.ptx"/>
+        <!-- Original: Berichtigung zu der Arbeit von E. Jacobsthal: Vertauschbarkeit transfiniter Ordnungstypen, Math. Ann. Bd. 64, S. 475-488, printed pages 160 -->
+        <xi:include href="entries/jacobsthal-1908.ptx"/>
+        <!-- Original: Die Zahlenskala auf der projektiven Geraden und die independente Geometrie dieser Geraden, printed pages 161-260 -->
+        <xi:include href="entries/hoelder-1908.ptx"/>
+        <!-- Original: Untersuchungen über die Grundlagen der Mengenlehre. I, printed pages 261-281 -->
+        <xi:include href="entries/zermelo-1908-2.ptx"/>
+        <!-- Original: The Vanishing of the Wronskian and the Problem of Linear Dependence, printed pages 282-298 -->
+        <xi:include href="entries/curtiss-1908.ptx"/>
+        <!-- Original: Über eine Konfiguration von geraden Linien im Raume, printed pages 299-309 -->
+        <xi:include href="entries/meyer-1908.ptx"/>
+        <!-- Original: Über die Umkehrbarkeit der Differentiationsordnung, printed pages 310-312 -->
+        <xi:include href="entries/timpe-1908.ptx"/>
+        <!-- Original: Über die Krümmung in der Variationsrechnung, printed pages 313-349 -->
+        <xi:include href="entries/landsberg-1908.ptx"/>
+        <!-- Original: On the limits of certain infinite series and integrals, printed pages 350-369 -->
+        <xi:include href="entries/bromwich-1908.ptx"/>
+        <!-- Original: Zur Theorie der linearen und nichtlinearen Integralgleichungen. III. Teil: Über die Auflösung der nichtlinearen Integralgleichung und die Verzweigung ihrer Lösungen, printed pages 370-399 -->
+        <xi:include href="entries/schmidt-1908.ptx"/>
+        <!-- Original: Zum Noetherschen Fundamentalsatz, printed pages 400-412 -->
+        <xi:include href="entries/loeffler-1908.ptx"/>
+        <!-- Original: Über die Wurzel vom kleinsten absoluten Betrage einer algebraischen Gleichung, printed pages 413-423 -->
+        <xi:include href="entries/fejer-1908.ptx"/>
+        <!-- Original: Über die Darstellung der ganzen Zahlen als Summen von nten Potenzen ganzer Zahlen, printed pages 424-427 -->
+        <xi:include href="entries/hurwitz-1908.ptx"/>
+        <!-- Original: Über die diophantische Gleichung x³y + y³z + z³x = 0, printed pages 428-430 -->
+        <xi:include href="entries/hurwitz-1908-2.ptx"/>
+        <!-- Original: Bemerkung zu meinem zweiten Beitrag zur Theorie der Punktmengen, printed pages 431-432 -->
+        <xi:include href="entries/schoenflies-1908.ptx"/>
+        <!-- Original: Zum Andenken an Adolph Mayer (1839-1908), printed pages 433-434 -->
+        <xi:include href="entries/vondermuehll-1908.ptx"/>
+        <!-- Original: Grundzüge einer Theorie der geordneten Mengen, printed pages 435-505 -->
+        <xi:include href="entries/hausdorff-1908.ptx"/>
+        <!-- Original: The Multiplication of Alephs, printed pages 506-512 -->
+        <xi:include href="entries/jourdain-1908.ptx"/>
+        <!-- Original: On those Principles of Mechanics which depend upon Processes of Variation, printed pages 513-527 -->
+        <xi:include href="entries/jourdain-1908-2.ptx"/>
+        <!-- Original: Eine neue partikuläre Lösung der Differentialgleichungen der Bewegung eines schweren starren Körpers um einen festen Punkt, printed pages 528-537 -->
+        <xi:include href="entries/kowalewski-1908.ptx"/>
+        <!-- Original: Ausgezeichnete Bewegungen des schweren unsymmetrischen Kreisels, printed pages 538-555 -->
+        <xi:include href="entries/staeckel-1908.ptx"/>
+        <!-- Original: Zur Theorie der trinomischen Gleichungen, printed pages 556-566 -->
+        <xi:include href="entries/bohl-1908.ptx"/>
+        <!-- Original: Über binäre bilineare Formen, printed pages 567-569 -->
+        <xi:include href="entries/pasch-1908.ptx"/>
+        <!-- Original: On the linear differential equation of hyperbolic type, printed pages 570-575 -->
+        <xi:include href="entries/mason-1908.ptx"/>
+
+    </book>
+</pretext>
