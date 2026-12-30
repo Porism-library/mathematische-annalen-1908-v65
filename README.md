@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 65
+# Mathematische Annalen, Volume 65
 
 1908
 
